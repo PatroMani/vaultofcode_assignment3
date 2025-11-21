@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editkaro.in Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+    <div class="logo">Editkaro<span>.in</span></div>
+    <nav>
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="short">Short-form</button>
+      <button class="filter-btn" data-filter="long">Long-form</button>
+      <button class="filter-btn" data-filter="gaming">Gaming</button>
+      <button class="filter-btn" data-filter="football">Football</button>
+      <button class="filter-btn" data-filter="ecomm">eCommerce Ads</button>
+      <button class="filter-btn" data-filter="docu">Documentary</button>
+      <button class="filter-btn" data-filter="color">Color Grading</button>
+      <button class="filter-btn" data-filter="anime">Anime</button>
+      <button class="filter-btn" data-filter="ads">Ads</button>
+    </nav>
+  </header>
+
+<main>
+    <section class="portfolio" id="portfolio">
+      <!-- Portfolio items (Update src/href/titles per client work) -->
+       <div class="portfolio-item" data-cat="short">
+        <div class="video-thumb" data-video="assets/short1.mp4">
+          <img src="short form video image.jpg" alt="Short-form Video"/>
+          <span>▶</span>
+        </div>
+        <h3>Short-form Video 1</h3>
+      </div>
+      <div class="portfolio-item" data-cat="long">
+        <div class="video-thumb" data-video="assets/long1.mp4">
+          <img src="long form video image.jpg" alt="Long-form Video"/>
+          <span>▶</span>
+        </div>
+        <h3>Long-form Video 1</h3>
+      </div>
+      <div class="portfolio-item" data-cat="gaming">
+        <div class="video-thumb" data-video="assets/gaming1.mp4">
+          <img src="gaming video.jpg" alt="Gaming Video"/>
+          <span>▶</span>
+        </div>
+        <h3>Gaming Video 1</h3>
+      </div>
+      <div class="portfolio-item" data-cat="football">
+        <div class="video-thumb" data-video="assets/football1.mp4">
+          <img src="football edit.jpg" alt="Football Edit"/>
+          <span>▶</span>
+        </div>
+        <h3>Football Edit 1</h3>
+      </div>
+      <div class="portfolio-item" data-cat="ecomm">
+        <div class="video-thumb" data-video="assets/ecomm1.mp4">
+          <img src="ecommerce.jpg" alt="eCommerce Ad"/>
+          <span>▶</span>
+        </div>
+        <h3>eCommerce Ad 1</h3>
+      </div>
+      <div class="portfolio-item" data-cat="docu">
+        <div class="video-thumb" data-video="assets/docu1.mp4">
+          <img src="documentary.jpg" alt="Documentary"/>
+          <span>▶</span>
+        </div>
+        <h3>Documentary 1</h3>
+      </div>
+      <div class="portfolio-item" data-cat="color">
+        <div class="video-thumb" data-video="assets/color1.mp4">
+          <img src="color grading.jpg" alt="Color Grading"/>
+          <span>▶</span>
+        </div>
+        <h3>Color Grading 1</h3>
+      </div>
+      <div class="portfolio-item" data-cat="anime">
+        <div class="video-thumb" data-video="assets/anime1.mp4">
+          <img src="anime.jpg" alt="Anime Video"/>
+          <span>▶</span>
+        </div>
+        <h3>Anime Video 1</h3>
+      </div>
+      <div class="portfolio-item" data-cat="ads">
+        <div class="video-thumb" data-video="assets/ads1.mp4">
+          <img src="ads.jpg" alt="Ad Video"/>
+          <span>▶</span>
+        </div>
+        <h3>Ad Video 1</h3>
+      </div>
+    </section>
+  </main>
+
+  <!-- Lightbox Modal -->
+  <div class="modal" id="modal">
+    <span class="close" id="closeBtn">&times;</span>
+    <video id="modalVideo" controls autoplay></video>
+  </div>
+
+  <footer>
+    <p>© 2025 Editkaro.in. All rights reserved.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
